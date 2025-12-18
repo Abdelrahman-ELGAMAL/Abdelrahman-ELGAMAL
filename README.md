@@ -1,16 +1,27 @@
-## Hi there 👋
+# 💫 About Me:
+I am deeply engaged as a Cloud Architect Azure DevOps for L'Oréal's Luxury Division, leading the technical refactoring of backend solutions and APIs for connected beauty applications across brands like Lancôme, Kiehl’s, and Biotherm. This involves transforming monolithic architectures into resilient, scalable microservices, deploying multi-zone architectures globally (APAC, EMEA, AMER, and an isolated setup for China), and ensuring 24/7 availability. My focus is on enhancing platform security, industrializing CI/CD pipelines with Azure DevOps, and co-designing the Core Data Model. I also ensure continuous technological watch, integrating innovative, high-value components.<br><br>I am keen to collaborate on complex digital transformation initiatives, particularly those involving the migration of legacy systems to cloud-native microservices architectures on Microsoft Azure. I'm also eager to partner on projects focused on designing and implementing robust, secure, and scalable solutions, optimizing DevOps practices, and guiding technical teams towards operational excellence. My expertise in advanced CI/CD, Infrastructure as Code, and comprehensive security strategies would be valuable for challenging architectural and development endeavors.<br><br>Given my extensive experience and commitment to continuous technological watch, I'm always looking for opportunities to deepen my expertise in cutting-edge Azure services and advanced architectural patterns. I would appreciate insights or discussions on emerging security threats in cloud environments and innovative mitigation strategies, or perhaps advanced practices in AI/ML integration within enterprise solutions on Azure. I'm also open to exchanging knowledge on optimizing cost efficiency for large-scale cloud deployments.<br><br>My professional journey is marked by continuous learning and adaptation. While I recently certified in Azure security and data fundamentals, I am perpetually engaged in a "veille technologique continue," particularly around the latest advancements in Azure services (like .NET 9.0 integration), cloud-native patterns, and cutting-edge security practices. I'm always exploring new tools and methodologies to enhance scalability, resilience, and cost-effectiveness in enterprise cloud solutions.<br><br>Feel free to ask me about solution architecture on Azure, advanced DevOps and CI/CD practices, microservices design and implementation, or leading complex technical projects. I have deep expertise in .NET development (.NET Core, 6.0-9.0), securing cloud environments (Azure AD, OAuth2, API security), and data integration with Azure Data Factory. I can also share insights on transitioning from monolithic to cloud-native architectures, or how to foster technical excellence within development teams.<br><br>Beyond my passion for cloud architecture and software development, I am a trilingual individual, fluent in French, English, and Arabic! In my free time, I enjoy practicing Jujitsu, running, weightlifting, and DIY projects. I also have a keen interest in security and cryptography, which I explore through reading and participating in various tech blogs, magazines, and forums.
 
-<!--
-**Abdelrahman-ELGAMAL/Abdelrahman-ELGAMAL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abdelrahmanelgamal/) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Abdelrahman-ELGAMAL&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Abdelrahman-ELGAMAL&theme=highcontrast&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelrahman-ELGAMAL&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Abdelrahman-ELGAMAL&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Abdelrahman-ELGAMAL&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+---
+[![](https://visitcount.itsvg.in/api?id=Abdelrahman-ELGAMAL&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
